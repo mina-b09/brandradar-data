@@ -14,7 +14,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "AllSaints",
@@ -31,7 +31,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "AllSaints",
@@ -48,7 +48,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "AllSaints",
@@ -65,7 +65,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Aritzia",
@@ -82,7 +82,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Aritzia",
@@ -99,7 +99,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "BOSS",
@@ -116,7 +116,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "BOSS",
@@ -133,24 +133,24 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Club Monaco",
     "country": "CA",
     "category": "Apparel",
     "url": "https://www.clubmonaco.ca",
-    "status": "SALE",
-    "preview": "Extended Sale: 30% Off Ends Tonight",
-    "detail": "One more opportunity to save. Shop before 11:59 PM EST. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
-    "email_date": "Wed, 02 Dec 2026 14:03:22 +0000 (UTC)",
-    "discount": "30% off",
+    "status": "NO DEALS",
+    "preview": "No active deals",
+    "detail": "No deal emails found in the last 3 days.",
+    "email_date": "N/A",
+    "discount": "N/A",
     "code": "N/A",
     "tags": [],
     "expires": "N/A",
-    "updated_at": "2026-12-02T18:53:47Z",
+    "updated_at": "2026-12-04T20:01:50Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Club Monaco",
@@ -167,7 +167,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Good American",
@@ -184,7 +184,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Motel Rocks",
@@ -201,7 +201,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Oh Polly",
@@ -218,7 +218,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Pangaia",
@@ -235,7 +235,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Skims",
@@ -252,24 +252,24 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Skinnydip London",
     "country": "Global",
     "category": "Apparel",
     "url": "https://www.skinnydiplondon.com",
-    "status": "SALE",
-    "preview": "It's Now Or Next Year",
-    "detail": "Get Up To 50% off every single thing 🫪 | HURRY. It all ends tonight ⏰ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
-    "email_date": "Wed, 02 Dec 2026 18:30:50 +0000",
-    "discount": "Up to 50% off",
+    "status": "NEW LAUNCH",
+    "preview": "Shrek x Skinnydip just dropped 💚 🧅 👑",
+    "detail": "Celebrate the 25th anniversary of Shrek with our new collection! ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+    "email_date": "Fri, 04 Dec 2026 10:02:15 +0000",
+    "discount": "N/A",
     "code": "N/A",
     "tags": [],
     "expires": "N/A",
-    "updated_at": "2026-12-02T18:53:47Z",
+    "updated_at": "2026-12-04T20:01:50Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Alo",
@@ -286,7 +286,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Alo",
@@ -303,7 +303,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Gymshark",
@@ -320,7 +320,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Gymshark",
@@ -337,7 +337,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Lululemon",
@@ -354,7 +354,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Lululemon",
@@ -371,7 +371,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-02T18:53:47Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Adidas",
@@ -388,7 +388,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Adidas",
@@ -405,7 +405,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Nike",
@@ -422,7 +422,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Nike",
@@ -439,7 +439,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Armani Beauty",
@@ -456,7 +456,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Armani Beauty",
@@ -473,7 +473,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Bobbi Brown",
@@ -490,7 +490,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Bobbi Brown",
@@ -507,7 +507,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Clinique",
@@ -524,7 +524,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Clinique",
@@ -541,7 +541,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Colourpop",
@@ -558,7 +558,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Danessa Myricks",
@@ -575,7 +575,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Glossier",
@@ -592,7 +592,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Huda Beauty",
@@ -609,7 +609,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Jones Road Beauty",
@@ -626,7 +626,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Juvia's Place",
@@ -643,7 +643,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Kylie Cosmetics",
@@ -660,7 +660,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Lisa Eldridge Beauty",
@@ -677,7 +677,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "MAC Cosmetics",
@@ -694,7 +694,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "MAC Cosmetics",
@@ -711,7 +711,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "MAC Cosmetics",
@@ -728,7 +728,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Merit",
@@ -745,7 +745,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Moira Beauty",
@@ -762,7 +762,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "NARS",
@@ -779,24 +779,24 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "NARS",
     "country": "US",
     "category": "Beauty",
     "url": "https://www.narscosmetics.com",
-    "status": "SALE",
-    "preview": "⏳ FINAL HOURS: 30% off ends soon",
-    "detail": "Spend $150 to unlock 4 FREE gifts ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
-    "email_date": "Tue, 01 Dec 2026 18:02:25 -0600",
-    "discount": "30% off",
+    "status": "NEW LAUNCH",
+    "preview": "NEW: Ski Bunny Set. $177 value.",
+    "detail": "Featuring an exclusive headband by Perfect Moment. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+    "email_date": "Fri, 04 Dec 2026 11:07:08 -0600",
+    "discount": "N/A",
     "code": "N/A",
     "tags": [],
     "expires": "N/A",
-    "updated_at": "2026-12-02T18:53:47Z",
+    "updated_at": "2026-12-04T20:01:50Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Pat McGrath Labs",
@@ -815,7 +815,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "YSL Beauty",
@@ -823,16 +823,16 @@
     "category": "Beauty",
     "url": "https://www.yslbeauty.ca",
     "status": "SALE",
-    "preview": "Black Friday is walking off the runway",
-    "detail": "🖤 LAST CHANCE to claim up to 25% off sitewide Add no-reply@mail.yslbeauty.ca to your address book to ensure that you receive our emails. View in browser MAKEUP FRAGRANCES SKINCARE ONLY A FEW HOURS LEFT",
-    "email_date": "Wed, 02 Dec 2026 19:53:24 -0600",
+    "preview": "BLACK FRIDAY: this is the end!",
+    "detail": "Online exclusive: up to 25% OFF sitewide Add no-reply@mail.yslbeauty.ca to your address book to ensure that you receive our emails. View in browser MAKEUP FRAGRANCES SKINCARE ONLY A FEW HOURS LEFT",
+    "email_date": "Wed, 02 Dec 2026 10:49:56 -0600",
     "discount": "Up to 25% off",
     "code": "N/A",
     "tags": [],
     "expires": "N/A",
-    "updated_at": "2026-12-04T18:24:30Z",
+    "updated_at": "2026-12-04T20:01:50Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "YSL Beauty",
@@ -849,7 +849,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Sephora",
@@ -866,7 +866,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Sephora",
@@ -883,7 +883,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Ulta",
@@ -900,7 +900,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Harry Rosen",
@@ -917,7 +917,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Holt Renfrew",
@@ -934,7 +934,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Dune London",
@@ -951,7 +951,7 @@
     "expires": "N/A",
     "updated_at": "2026-12-04T18:24:30Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Desert Steel",
@@ -968,24 +968,24 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Strathberry",
     "country": "Global",
     "category": "Leather Goods & Accessories",
     "url": "https://www.strathberry.com",
-    "status": "SALE",
-    "preview": "Choose a Complimentary Gift",
-    "detail": "Cashmere gloves, a silk scarf or cardholder &gt; ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
-    "email_date": "Wed, 02 Dec 2026 13:01:51 +0000 (UTC)",
+    "status": "NEW LAUNCH",
+    "preview": "The New Season Has Arrived",
+    "detail": "Discover new-season colourways and signature styles &gt; ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+    "email_date": "Fri, 04 Dec 2026 13:02:05 +0000 (UTC)",
     "discount": "N/A",
     "code": "N/A",
     "tags": [],
     "expires": "N/A",
-    "updated_at": "2026-12-02T18:53:47Z",
+    "updated_at": "2026-12-04T20:01:50Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Revolve",
@@ -1002,7 +1002,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Beard Brand",
@@ -1019,7 +1019,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Sun Bum",
@@ -1036,7 +1036,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Condor Cycles",
@@ -1053,7 +1053,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "SportingLife",
@@ -1070,7 +1070,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Montce Swim",
@@ -1087,7 +1087,7 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   },
   {
     "brand": "Triangl",
@@ -1104,6 +1104,6 @@
     "expires": "N/A",
     "updated_at": "2026-10-06T18:14:56Z",
     "source": "email",
-    "checked_at": "2026-12-04T18:40:33Z"
+    "checked_at": "2026-12-04T20:01:50Z"
   }
 ]
